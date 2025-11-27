@@ -1,4 +1,4 @@
-# 🦗 Mantis AI Agent - Backend Server
+# Mantis AI Agent - Backend Server
 
 Servidor backend construido con **NestJS** que implementa un agente de inteligencia artificial autónomo utilizando **LangChain** y **Groq (Llama 3)**.
 
